@@ -11,14 +11,14 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.3",
-    "@astrojs/sitemap": "3.7.4",
-    "astro": "7.4.12",
+    "@astrojs/cloudflare": "14.4.9",
+    "@astrojs/sitemap": "3.7.6",
+    "astro": "7.4.13",
     "jspdf": "4.2.1",
     "jspdf-autotable": "5.0.9"
   },
   "devDependencies": {
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "wrangler": "4.173.1"
   },
   "engines": {
